@@ -42,6 +42,7 @@ Initially I started with a standalone installation of Rancher v2.0.6 on the mana
 
 ## NFS servers
 ### cluster01: SDS with CEPH and Rook.io
+![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/Cluster01-D.svg)
 ### cluster02: Longhorn and various NFS providers
 ![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/Cluster02-D.svg)
 
