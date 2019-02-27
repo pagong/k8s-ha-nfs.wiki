@@ -6,6 +6,7 @@ My aim is building a dedicated Kubernetes cluster that provides highly available
 The provisioned NFS exports shall be consumed by containerized applications in separate K8s clusters.
 
 ## Physical hosting platform
+![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/KVM-for-k8s-08.svg)
 * Hardware
 1. Three refurbished DELL T1600 workstations with 24GB RAM and two HDD (250GB for OS and 2TB DATA) each, used as [KVM](https://www.linux-kvm.org/) hypervisor hosts: kvm-node11, kvm-node12, kvm-node13.
 2. One refurbished DELL E5420 laptop with 16GB RAM and 250GB SSD for OS, used for K8s management with [Rancher 2.x](https://rancher.com/products/rancher/): kvm-mgmt.
@@ -18,6 +19,7 @@ The provisioned NFS exports shall be consumed by containerized applications in s
 2. One Wifi access point and router, providing Intranet and Internet connections.
 
 ## KVM hypervisor
+![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/KVM-node11-04a.svg)
 * 12 [QEMU](https://www.qemu.org/) virtual guests forming 4 [Kubernetes](https://kubernetes.io/) clusters:
 1. **cluster01**: 3 nodes running [Ubuntu 16.04](http://releases.ubuntu.com/16.04/) (with 2vCPU and 4GB RAM each):
 k8s-node11, k8s-node21, k8s-node31.
@@ -41,7 +43,9 @@ Initially I started with a standalone installation of Rancher v2.0.6 on the mana
 ## NFS servers
 ### cluster01: SDS with CEPH and Rook.io
 ### cluster02: Longhorn and various NFS providers
+![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/Cluster02-D.svg)
 
 ## NFS clients
 ### cluster03: Proof-of-Concept with User Applications
+![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/Cluster03-D.svg)
 ### cluster04: Infrastructure Applications
