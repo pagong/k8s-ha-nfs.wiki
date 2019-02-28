@@ -51,5 +51,7 @@ Initially I started with a standalone installation of Rancher v2.0.6 on the mana
 
 ## NFS clients
 ### cluster03: Proof-of-Concept with User Applications
+[Proof of Concept with User Applications](https://github.com/pagong/k8s-ha-nfs/wiki/cluster03:-Proof-of-Concept-with-User-Applications)
 ![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/Cluster03-D.svg)
+
 ### cluster04: Infrastructure Applications
