@@ -56,6 +56,6 @@ One of them is a [NFS](https://github.com/rook/rook/tree/release-0.9/cluster/exa
 This provisioner, called `rook-nfs`, is better than the `nfs-server-provisioner`, for three reasons:
 1. It is quite easy to have several instances of `rook-nfs` running. Each one needs it's own namespace and can provision multiple NFS exports from it's external IP.
 2. Since the docker binary is using only TCP ports, `metalLB` is able to assign an external IP to each NFS server's service.
-3. Since the underlying longhorn PVs of the NFS exports are directly exported by `ganesha`, there is no need to create dummy PVs and PVCs for the NFS clients usage.
+3. Since the underlying longhorn PVs of the NFS exports are directly exported by `ganesha`, there is no need to create dummy PVs and PVCs for the NFS clients.
 
 That's why I recommend using the `rook-nfs` provisioners for inter-cluster (and intra-cluster) NFS shares. 
