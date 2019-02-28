@@ -8,7 +8,7 @@ I made three copies of the `nfs-client` deploy directory and adapted the YAML fi
 
 ![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/Cluster03-D.svg)
 
-After these preparations I could start deploying some stateful user applications via helm charts to my application cluster.
+After these preparations, I could start deploying some stateful user applications via helm charts to my application cluster.
 I've used [metalLB](https://github.com/google/metallb) again, to get an externally accessible IP address for the helm apps.
 
 ## DokuWiki
