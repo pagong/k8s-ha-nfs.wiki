@@ -8,15 +8,15 @@ I made three copies of the `nfs-client` deploy directory and adapted the YAML fi
 
 ![](https://github.com/pagong/k8s-ha-nfs/blob/master/images/Cluster03-D.svg)
 
-After these preparations, I could start deploying some stateful user applications via helm charts to my application cluster.
+After these preparations, I could start deploying some _stateful_ user applications via helm charts to my application cluster.
 I've used [metalLB](https://github.com/google/metallb) again, to get externally accessible IP addresses for each of the 3 helm apps.
 
 ## DokuWiki
-`DokuWiki` uses two PVs: one for the `Apache` web server and another one for [DokuWiki](https://github.com/helm/charts/tree/master/stable/dokuwiki) itself.
+[DokuWiki](https://github.com/helm/charts/tree/master/stable/dokuwiki) uses two PVs: one for the `Apache` web server and another one for `DokuWiki` itself.
 
 ## Ghost
-The `Ghost` CMS has an additional dependency on a database app: `MariaDB`. 
-That's why three PVs are needed for the `Ghost` app: two PVs for `MariaDB` and one PV for [Ghost](https://github.com/helm/charts/tree/master/stable/ghost) itself.
+The [Ghost](https://github.com/helm/charts/tree/master/stable/ghost) CMS has an additional dependency on a database app: `MariaDB`. 
+That's why three PVs are needed for the `Ghost` app: two PVs for `MariaDB` and one PV for `Ghost` itself.
 
 ## NextCloud
-I did not have success so far, in installing `NextCloud` via the stable helm [chart](https://github.com/helm/charts/tree/master/stable/nextcloud).  :-(
+I did not have success so far, in installing [NextCloud](https://github.com/helm/charts/tree/master/stable/nextcloud) via the stable helm chart.  :-(
